@@ -1,0 +1,114 @@
+{
+    /*Obligatory keys*/
+    "manifest_version": 3,
+    "name": "extension", /*Name of your extension*/
+    "version": "1.0.0"//, /*Version of your extension*/
+    
+    /*Keys required by Chrome Web Store*/
+    //"description": "Description", /*Description of your project. No more than 132 characters.*/
+    //"icons": {    /*Icons which webstore can use. Numbers are sizes of an image*/
+    //     "16": "path/to/icon16.png",
+    //     "32": "path/to/icon32.png",
+    //     "48": "path/to/icon48.png",
+    //     "128": "path/to/icon128.png"
+    //},
+
+    /*Optional keys*/
+    // "action": { /*Optional, adds settings for extension icon behaviour in the tooltip*/
+    //     "default_icon": {              /*Optional, pathes to icons file which must be used for the tooltip. Each is optional*/
+    //         "16": "path/to/icon16.png",   /*16x16px*/
+    //         "24": "path/to/icon24.png",   /*24x24px*/
+    //         "32": "path/to/icon32.png"    /*32x32px*/
+    //     },
+    //     "default_title": "Click Me",   /*Optional, title which will be shown when user clicks on the extension icon in the tooltip*/
+    //     "default_popup": "popup.html"  /*Optional, path to html file which will be rendered when user clicks on the extension icon in the tooltip*/
+    // },
+    // "background": { /*Optional, adds background script to the extension. It doesn't have an acess to default_popup or pages but can use chrome api*/
+    //     "service_worker": "path/to/service_worker.js" /*Required if you have key background. Path to the file of the service worker*/
+    // }
+    // "chrome_settings_overrides": { /*Optional, adds overrides for Chrome*/
+    //     "homepage": "https://www.homepage.com", /*Optional, changing homepage*/
+    //     "search_provider": { /*Optional, changing search systems settings. More details on https://developer.chrome.com/docs/extensions/reference/manifest/chrome-settings-override*/
+    //         "name": "name.__MSG_url_domain__",
+    //         "keyword": "keyword.__MSG_url_domain__",
+    //         "search_url": "https://www.foo.__MSG_url_domain__/s?q={searchTerms}",
+    //         "favicon_url": "https://www.foo.__MSG_url_domain__/favicon.ico",
+    //         "suggest_url": "https://www.foo.__MSG_url_domain__/suggest?q={searchTerms}",
+    //         "instant_url": "https://www.foo.__MSG_url_domain__/instant?q={searchTerms}",
+    //         "image_url": "https://www.foo.__MSG_url_domain__/image?q={searchTerms}",
+    //         "search_url_post_params": "search_lang=__MSG_url_domain__",
+    //         "suggest_url_post_params": "suggest_lang=__MSG_url_domain__",
+    //         "instant_url_post_params": "instant_lang=__MSG_url_domain__",
+    //         "image_url_post_params": "image_lang=__MSG_url_domain__",
+    //         "alternate_urls": [
+    //             "https://www.moo.__MSG_url_domain__/s?q={searchTerms}",
+    //             "https://www.noo.__MSG_url_domain__/s?q={searchTerms}"
+    //         ],
+    //         "encoding": "UTF-8",
+    //         "is_default": true
+    //     },
+    //     "startup_pages": ["https://www.startup.com"] /*Optional, starting page which user see when chrome is starting up.*/
+    // },
+    // "commands": { /*Optional, adds shortcut commands for extension*/
+    //     "command_name": { /*Name for the command*/
+    //         "suggested_key": { /*If you put a string here it equals to default key*/
+    //             "default": "Ctrl+Shift+Y",
+    //             "windows": "Ctrl+Shift+Y",
+    //             "mac": "Command+Shift+Y",
+    //             "chromeos": "Ctrl+Shift+U",
+    //             "linux": "Ctrl+Shift+J"
+    //         },
+    //         "description": "Run \"command_name\" on the current page." /*Optional, description of your command*/
+    //     }
+    // },
+    // "content_scripts": [ /*Optional, array of scripts which are injected to the pages*/
+    //     {
+    //         "matches": [ "https://implement_here.com" ], /*Required. Pages where extension will implement content script*/
+    //         "css": [ "content_css.css" ], /*Optional, array of css files which must be injected*/
+    //         "js": [ "content_js.js" ], /*Optional, array of js files which must be injected*/
+    //         "run_at": "document_idle", /*Optional, when script must be injected. 
+    //         'document_start' - Injecting in the start of page creating
+    //         'document_end' - Injecting when DOM is completed
+    //         'document_idle' - Injecting right before window.onload fires
+    //         Deafult is 'document_idle' */
+    //         "match_about_blank": false, /*Optional, whether the script should inject into an about:blank frame or not.
+    //         Default is false */
+    //         "match_origin_as_fallback": false, /*Optional, whether the script should inject in frames that were created by a matching origin, but whose URL or origin may not directly match the pattern.
+    //         Default is false */
+    //         "world": "ISOLATED"/*Optional, could be ISOLATED or MAIN. Defines where will be content script executed - in real world or copied
+    //         Default is ISOLATED */
+    //     }
+    // ]
+    // "key": "your_key", /*Optional, key which can define extension ID*/
+    // "minimum_chrome_version": "107.0.5304.87", /*Optional, minimum version of Chrome. Users which have lower version would see "Not compatible"*/
+    // "oath2": { /*Optional, allows to use oath2 functions*/
+    //     "client_id": "<your_client_id>",/*ID of your oath2*/
+    //     "scopes": [ "https://www.googleapis.com/auth/userinfo.email" ]/*Array of "permissions" your extension rrequests in oath2*/
+    // },
+    // "omnibox": { /*Optional, allows extension to interact with Google Chrome's address bar*/
+    //     "keyword": "<your_keyword>"/*Keyword which works as a command*/
+    // },
+    // "pernissions": [ "tabs" ], /*Optional, permissions for APIs for your extension*/
+    // "requirements": {/*Optional, requirements by user's computer*/
+    //     "3D": {/*Requires GPU hardware acceleration*/
+    //         "features": [ "webgl" ]/*Array of requirements. May be "webgl". Also possible "css3d"*/    
+    //     }
+    // },
+    // "short_name": "<shortname>", /*Short name for your extension. Maximum is 12 characers.*/
+    // "version_name": "<version in name>", /*Version of your extension in words*/
+    // "storage": { /*Optional, adds special storage called "managed". YOu have to define it in the json! It's in access with storage.managed API*/
+    //     "managed_schema": "path/to/schema_file.json" /*Path to file of the schema*/
+    // },
+    // "update_url": "https://linktoyoursite.com/extension", /*Optional, url of the site where user can install updated version. Recommended if your are hosting extension outside Chrome Webstore*/
+    // "web_accessible_resources": [ /*Optional, defines the files which can be accessed by other web pages or extensions*/
+    //     {
+    //         "resources": [ "text.txt", "assets/cat.png" ], /*Array of relatives pathes to these resources from root folder. Sign * may be used as any characters.*/
+    //         "mathces": [ "https://google.com/*" ], /*Array of sites, which have an access to the resources. It uses only domen so the path finishes with /* */
+    //         "extension_ids": [ "id" ], /*Array of strings - ids of extensions which can access these resources.*/
+    //         "use_dynamic_url": true /*Boolean, defines creation of unique session for each chrome reload using which othere sites or extensions can reach these resources.*/
+    //     }
+    // ],
+    // "side_panel": { /*Optional, adds side panel*/
+    //     "default_path": "htmls/side_panel.html" /*Path to html file with this side panel*/
+    // }
+}   
